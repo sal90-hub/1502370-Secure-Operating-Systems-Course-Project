@@ -48,3 +48,15 @@ g++ -std=c++17 Shadow.cpp -o shadow
 g++ -std=c++17 Combined.cpp -o combined
 ```
 ---
+
+## Scope & Limitations
+Educational Prototype: Built to illustrate core memory corruption and stack/return-address defense concepts rather than serve as a production compiler runtime or full OS kernel hardening solution.
+
+Architecture & Compiler Dependent: Stack layouts, calling conventions, and compiler optimizations vary across architectures and compiler versions.
+
+---
+
+## Disclaimer
+This project was created for educational and authorized security experimentation. Only test vulnerability demonstrations and memory exploitation concepts in safe, isolated environments that you own or have explicit permission to use.
+
+---
